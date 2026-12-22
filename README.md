@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=rect&color=0:0F1115,100:1E293B&height=130&section=header&text=Weo0o0&fontSize=40&fontColor=E2E8F0&fontAlignY=42&desc=SOC%20Analyst%20%C2%B7%20Security%20Automation%20Developer&descSize=16&descColor=38BDF8&descAlignY=68)
+![Header](./assets/header.svg)
 
 [![Blog](https://img.shields.io/badge/Blog-weo0o0.github.io-0F1115?style=flat-square&logo=githubpages&logoColor=38BDF8&labelColor=161A20)](https://weo0o0.github.io/)
 [![X](https://img.shields.io/badge/X-@Hyeon__Backsu-0F1115?style=flat-square&logo=x&logoColor=E2E8F0&labelColor=161A20)](https://x.com/Hyeon_Backsu)
